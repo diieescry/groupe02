@@ -1,6 +1,9 @@
 # OPSH – Mini Shell en Python
 
-**Réalisé par : Malak Alouan**  
+**Réalisé par : Malak Alouan**
+               **Yassine Sebati**
+               **Firdaousse Belaili**
+               **Aya Elasri**
 **UIR / ESIN – Systèmes d’exploitation**
 
 ## Description du projet
